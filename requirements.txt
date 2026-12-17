@@ -1,0 +1,3 @@
+openosint
+reportlab
+uv

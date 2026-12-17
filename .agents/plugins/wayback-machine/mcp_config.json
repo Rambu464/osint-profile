@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wayback-machine": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "mcp-wayback-machine"
+      ]
+    }
+  }
+}

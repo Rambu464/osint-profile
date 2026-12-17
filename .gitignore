@@ -1,0 +1,28 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated dossiers (NEVER commit real individual dossiers to a public repo)
+dossiers/*
+!dossiers/.gitkeep
+
+# Local machine-specific MCP configs (use mcp_config.example.json templates instead)
+.agents/plugins/openosint/mcp_config.json
+.agents/plugins/linkedin-mcp/mcp_config.json
+
+# Secrets, cookies & session files
+.env
+.env.*
+*.key
+*.pem
+credentials.ini
+*session*.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log

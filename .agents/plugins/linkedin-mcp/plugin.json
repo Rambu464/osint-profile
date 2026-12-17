@@ -1,0 +1,7 @@
+{
+  "name": "linkedin-mcp",
+  "displayName": "LinkedIn MCP Server",
+  "description": "Read structured LinkedIn person profiles (experience, education, skills, recent posts) and company pages via authenticated browser session.",
+  "homepage": "https://github.com/stickerdaniel/linkedin-mcp-server",
+  "repository": "https://github.com/stickerdaniel/linkedin-mcp-server"
+}

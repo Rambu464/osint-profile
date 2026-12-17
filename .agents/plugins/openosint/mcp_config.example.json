@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "openosint": {
+      "command": "<ABSOLUTE_PATH_TO_REPO>/.venv/Scripts/openosint-mcp.exe",
+      "args": [],
+      "env": {
+        "OPENOSINT_ALLOW_ACTIVE": "0"
+      }
+    }
+  }
+}

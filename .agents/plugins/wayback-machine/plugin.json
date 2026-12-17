@@ -1,0 +1,7 @@
+{
+  "name": "wayback-machine",
+  "displayName": "Wayback Machine MCP",
+  "description": "Search Internet Archive CDX records, retrieve historical web snapshots, and compare page changes via Wayback Machine MCP (no API keys required).",
+  "homepage": "https://github.com/Mearman/mcp-wayback-machine",
+  "repository": "https://github.com/Mearman/mcp-wayback-machine"
+}
